@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 40px 20px;
+    font-family: "segoe UI", Arial, sans-serif;
+    color: #f5e6b3;
+    background: linear-gradient(160deg, #000000, #1a1a1a 60%, #2b2208);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #d4af37;
+    text-shadow: 0 2xp 8xp rgba(212, 175, 55, 0.4);
+}
+
+#city-input {
+    width: 100%;
+    max-width: 360px;
+    padding: 14px 18px;
+    font-size: 1rem;
+    border: 2px solid #d4af37;
+    border-radius: 30px;
+    outline: none;
+    background: #111111;
+    color: #f5e6b3;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+#city-input:focus {
+    box-shadow: 0 0 0 3px rgba( 212, 175, 55, 0.5);
+}
+
+#search-btn {
+    width: 100%;
+    max-width: 360px;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #000000;
+    background: linear-gradient(135deg, #f5d76e, #d4af37);
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+}
+
+#search-btn:hover {
+    background: linear-gradient(135deg, #ffe38a, #e6bd3c);
+}
+
+#search-btn:active {
+    transform: scale(0.97);
+}
+
+#results {
+    width: 100%;
+    max-width: 360px;
+    margin-top: 10px;
+    padding: 24px;
+    text-align: center;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #f5e6b3;
+    background: rgba(0, 0, 0, 0.6);
+    border: 1px solid #d4ef37;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(212, 175, 55, 0.2);
+}
+
+/*hides the card until Javascript puts somthing inside */
+#results:empty{
+    display: none;
+}
+
+
